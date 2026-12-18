@@ -1,0 +1,1 @@
+-- EduMate AI — database schema (placeholder)
